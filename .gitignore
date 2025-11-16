@@ -1,0 +1,6 @@
+*.log
+.env
+.terraform
+/node_modules
+/venv
+.DS_Store
